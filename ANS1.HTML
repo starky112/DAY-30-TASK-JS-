@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Online Shopping</title>
+  <style>
+    body {
+      font-family: Arial;
+    }
+
+    .product {
+      margin: 10px 0;
+    }
+
+    .cart {
+      font-size: 20px;
+      margin-bottom: 20px;
+    }
+
+    button {
+      padding: 5px 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h2>🛒 My Shop</h2>
+
+  <div class="cart">
+    Cart Items: <span id="cart-count">0</span>
+  </div>
+
+  <div class="product">
+    <p>Product 1 - Rs100</p>
+    <button onclick="addToCart()">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <p>Product 2 - Rs200</p>
+    <button onclick="addToCart()">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <p>Product 3 - Rs300</p>
+    <button onclick="addToCart()">Add to Cart</button>
+  </div>
+
+  <script>
+    let count = 0;
+
+    function addToCart() {
+      count++;
+      document.getElementById("cart-count").innerText = count;
+    }
+  </script>
+
+</body>
+
+</html>
